@@ -1,0 +1,63 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#index{
+    height: 80px;
+    width: 100%;
+    background-color: #081b31;
+}
+#indexname{
+    color: white;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 50%;
+    font-size: 2rem;
+}
+img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    border: 3px solid black;
+    margin: 5px;
+    margin-top: 30px;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+}
+img:hover{
+    border: 5px solid red;
+    cursor: pointer;
+}
+.game{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.you{
+    margin: 20px;
+}
+.com{
+    margin:20px ;
+}
+#your{
+    font-size: 3rem;
+}
+#computer{
+    font-size: 3rem;
+}
+.play{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+#move{
+    background-color: #081b31;
+    color: #fff;
+    border-radius: 1rem;
+    font-size: 2rem;
+}
